@@ -1,2 +1,3 @@
 "STEAM_0:1:12345678": "test"
 "STEAM_0:0:384406331": "dolboeb randomni"
+"STEAM_0:0:596241101": "Ripper"
