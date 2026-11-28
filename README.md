@@ -1,2 +1,4 @@
 # DataBazeV2
-sosi
+Garry's mod cheater database
+
+uses "id": "name" for cheaters
