@@ -1,1 +1,14 @@
 "STEAM_0:0:596241101": "Ripper" -- dobloeb vnatyre ajaja
+"STEAM_0:0:839341058": "makvin"
+"STEAM_0:1:456199741": "DragonMirror" -- pedik
+"STEAM_0:1:558686328": "mishator" -- paster №1
+"STEAM_0:0:623709208": "afgan" -- paster №2
+"STEAM_0:1:753651797": "gorox" -- bomj 1
+"STEAM_0:0:318342823": "alcatraz" -- bomj 2
+"STEAM_0:1:193746357": "mishator" -- mishator alt
+"STEAM_0:1:326214473": "gorox" -- gorox alt
+"STEAM_0:0:512920664": "zodiaka" -- lox
+"STEAM_0:0:939003023": "webber" -- ponyatno
+"STEAM_0:0:697853847": "sidr" -- bomj paster
+"STEAM_0:1:375319696": "ebanat s mishasense" -- bomj
+"STEAM_0:0:599999607": "alcatraz" -- alt ajaj
